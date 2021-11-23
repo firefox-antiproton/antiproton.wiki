@@ -1,1 +1,12 @@
 Welcome to the antiproton wiki!
+
+1. Enable loading of userChrome.css in Firefox
+* Type about:config in the Firefox address bar. Confirm that you will be careful.
+* Find **toolkit.legacyUserProfileCustomizations.stylesheets** property. Set this option to true.
+* Restart Firefox browser.
+2. Install userChrome.css file
+* Open your profile folder in any file explorer.
+* Open the directory <your profile folder>\AppData\Roaming\Mozilla\Firefox\Profiles\<the firefox profile folder>.
+* Create the folder named chrome
+* Copy userChrome.css file into chrome folder
+* Restart Firefox if the browser is active
